@@ -9,5 +9,7 @@ This Thread class made for
   - Get JSON sytle result of query at php web page.
 
 
+parse like this web page, {"num":1,"str":"str"}
+
 
 Will be update...
